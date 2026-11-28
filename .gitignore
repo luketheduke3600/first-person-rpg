@@ -1,0 +1,9 @@
+# Stock RPG Maker MV assets (copied from the MV install's NewData; restore by
+# copying NewData/img and NewData/audio from your MV install).
+/audio/
+/img/*
+!/img/dungeon/
+
+# Runtime / editor output
+/save/
+/node_modules/
